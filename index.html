@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LCK Academy | Love · Courage · Knowledge — Nursery & Primary School, Roodepoort</title>
+<meta name="description" content="LCK Academy is a nurturing independent nursery and primary school in Florida, Roodepoort, for children aged 2 to Grade 7. Small classes of 1:20, qualified educators, built on Love, Courage and Knowledge. Book a tour today." />
+<meta name="theme-color" content="#1b5e3f" />
+<meta property="og:title" content="LCK Academy — Love · Courage · Knowledge" />
+<meta property="og:description" content="A nurturing nursery and primary school in Roodepoort for ages 2 to Grade 7. Small classes, qualified educators. Book a tour." />
+<meta property="og:type" content="website" />
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231b5e3f'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='52' font-weight='bold' text-anchor='middle' fill='%23f2b705'%3EL%3C/text%3E%3C/svg%3E" />
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --green:#1b5e3f;        /* crest green */
+  --green-deep:#0f3d28;
+  --green-light:#2e8b5e;
+  --red:#c8102e;          /* crest red */
+  --red-deep:#9c0c23;
+  --gold:#f2b705;         /* crest gold */
+  --gold-soft:#ffd659;
+  --cream:#fbf8f1;
+  --ink:#1c2620;
+  --ink-soft:#4b564f;
+  --line:#e7e1d3;
+  --white:#ffffff;
+  --shadow:0 18px 50px -24px rgba(15,61,40,.5);
+  --shadow-sm:0 8px 24px -14px rgba(15,61,40,.45);
+  --radius:20px;
+  --maxw:1180px;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);
+  font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.15;color:var(--green-deep);margin:0 0 .5rem;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4.4rem)}
+h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+h3{font-size:1.35rem}
+p{margin:0 0 1rem}
+a{color:var(--green)}
+img{max-width:100%;display:block}
+.wrap{width:min(var(--maxw),100% - 3rem);margin-inline:auto}
+section{position:relative}
+.eyebrow{font-family:var(--sans);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--red);margin:0 0 .9rem;display:inline-flex;align-items:center;gap:.6rem}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold);display:inline-block}
+.center{text-align:center}
+.center .eyebrow{display:inline-flex}
+.lead{font-size:clamp(1.05rem,2vw,1.28rem);color:var(--ink-soft)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--sans);font-weight:700;font-size:1rem;
+  padding:.85rem 1.6rem;border-radius:999px;text-decoration:none;cursor:pointer;border:2px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{background:var(--gold);color:var(--green-deep);box-shadow:0 10px 24px -10px rgba(242,183,5,.8)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 16px 30px -10px rgba(242,183,5,.9)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -12px rgba(200,16,46,.9)}
+.btn-red:hover{transform:translateY(-3px);background:var(--red-deep)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{transform:translateY(-3px);background:var(--green-deep)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff;transform:translateY(-3px)}
+.btn-outline{background:transparent;color:var(--green);border-color:var(--green)}
+.btn-outline:hover{background:var(--green);color:#fff;transform:translateY(-3px)}
+
+/* ============ TOP BAR ============ */
+.topbar{background:var(--green-deep);color:#e9f3ec;font-size:.86rem}
+.topbar .wrap{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap;padding:.5rem 0;justify-content:center}
+.topbar a{color:#e9f3ec;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.topbar a:hover{color:var(--gold-soft)}
+.topbar svg{width:15px;height:15px;opacity:.85}
+.topbar .sep{opacity:.35}
+@media(max-width:640px){.topbar .hide-sm{display:none}}
+
+/* ============ HEADER / NAV ============ */
+header.site{position:sticky;top:0;z-index:60;background:rgba(251,248,241,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.site.scrolled{box-shadow:0 10px 30px -20px rgba(15,61,40,.6)}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.6rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;margin-right:auto}
+.brand .crest-sm{width:46px;height:52px;flex:none}
+.brand-logo{height:50px;width:auto;flex:none}
+.brand b{font-family:var(--serif);font-size:1.3rem;color:var(--green-deep);line-height:1;display:block}
+.brand span{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red);font-weight:800}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main a{text-decoration:none;color:var(--ink);font-weight:600;padding:.5rem .85rem;border-radius:999px;font-size:.97rem;transition:background .15s,color .15s}
+nav.main a:hover{background:#eef3ee;color:var(--green-deep)}
+.nav-cta{display:flex;gap:.5rem;align-items:center}
+.menu-btn{display:none;background:var(--green);border:0;width:46px;height:46px;border-radius:12px;cursor:pointer;flex-direction:column;gap:5px;align-items:center;justify-content:center}
+.menu-btn span{width:22px;height:2.5px;background:#fff;border-radius:2px;transition:.25s}
+.menu-btn.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+@media(max-width:940px){
+  nav.main{position:fixed;inset:0 0 0 auto;width:min(320px,82vw);background:var(--white);transform:translateX(105%);transition:transform .3s ease;box-shadow:-20px 0 50px -20px rgba(0,0,0,.4);padding:5rem 1.4rem;z-index:70}
+  nav.main.open{transform:translateX(0)}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.85rem 1rem;font-size:1.1rem;border-bottom:1px solid var(--line);border-radius:0}
+  .menu-btn{display:flex}
+  .header-cta-desktop{display:none}
+  .scrim{position:fixed;inset:0;background:rgba(15,61,40,.5);opacity:0;visibility:hidden;transition:.3s;z-index:65}
+  .scrim.show{opacity:1;visibility:visible}
+}
+@media(min-width:941px){.scrim{display:none}}
+
+/* ============ HERO ============ */
+.hero{position:relative;overflow:hidden;color:#fff;display:flex;align-items:center;
+  min-height:clamp(540px,82vh,760px);padding:clamp(3rem,7vw,5rem) 0 clamp(5rem,9vw,6.5rem);
+  background:
+   linear-gradient(98deg,rgba(9,38,25,.96) 0%,rgba(13,55,37,.86) 40%,rgba(15,61,40,.52) 66%,rgba(15,61,40,.22) 100%),
+   url("media/hero.jpg") center 22%/cover no-repeat}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--cream);
+  clip-path:polygon(0 100%,100% 100%,100% 0,0 55%);z-index:3}
+.hero-inner{position:relative;z-index:2;max-width:46rem}
+.hero h1{color:#fff;max-width:16ch;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.hero h1 .accent{color:var(--gold-soft)}
+.hero .lead{color:#eafaf0;max-width:46ch;margin-bottom:1.8rem;text-shadow:0 1px 10px rgba(0,0,0,.3)}
+.hero .actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  padding:.45rem .9rem;border-radius:999px;font-size:.84rem;font-weight:600;color:#eafaf0}
+.chip svg{width:15px;height:15px;color:var(--gold-soft)}
+.hero-art{display:flex;justify-content:center;align-items:center;position:relative}
+.hero-blob{position:absolute;width:118%;aspect-ratio:1;background:radial-gradient(circle,rgba(255,255,255,.12),transparent 62%);border-radius:50%}
+.crest-lg{width:min(340px,80%);filter:drop-shadow(0 30px 50px rgba(0,0,0,.45));animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@media(prefers-reduced-motion:reduce){.crest-lg{animation:none}}
+@media(max-width:720px){
+  .hero{text-align:center;min-height:auto}
+  .hero-inner{max-width:none}
+  .hero h1,.hero .lead{max-width:none;margin-inline:auto}
+  .hero .actions,.chips{justify-content:center}
+}
+
+/* ============ STATS STRIP ============ */
+.stats{margin-top:-2.5rem;position:relative;z-index:5}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);padding:1.6rem 1.2rem}
+.stat{text-align:center;padding:.3rem}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.5rem);color:var(--red);line-height:1}
+.stat span{font-size:.82rem;font-weight:700;letter-spacing:.04em;color:var(--ink-soft);text-transform:uppercase}
+@media(max-width:620px){.stats .wrap{grid-template-columns:1fr 1fr;gap:.6rem;padding:1.2rem}}
+
+/* ============ SECTIONS ============ */
+.pad{padding:clamp(3.5rem,7vw,6rem) 0}
+.pad-sm{padding:clamp(2.5rem,5vw,4rem) 0}
+.sec-head{max-width:40rem}
+.sec-head.center{margin-inline:auto}
+
+/* WELCOME */
+.welcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.welcome-media{position:relative}
+.photo{border-radius:var(--radius);box-shadow:var(--shadow);background:
+  linear-gradient(135deg,#eef4ee,#dfeee4);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;
+  color:var(--green-light);text-align:center;overflow:hidden;border:1px solid var(--line)}
+.photo svg{width:56px;height:56px;opacity:.5}
+.photo .ph-label{position:absolute;bottom:12px;left:12px;right:12px;font-size:.74rem;color:var(--ink-soft);font-weight:600;opacity:.75}
+.photo-img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;border:1px solid var(--line)}
+.welcome-media .badge-float{position:absolute;bottom:-26px;right:-18px;background:var(--red);color:#fff;border-radius:16px;
+  padding:1rem 1.3rem;box-shadow:var(--shadow);text-align:center;transform:rotate(-3deg)}
+.welcome-media .badge-float b{font-family:var(--serif);font-size:1.5rem;display:block;line-height:1}
+.welcome-media .badge-float span{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;opacity:.9}
+.sig{font-family:var(--serif);font-style:italic;color:var(--green);margin-top:.5rem}
+blockquote.founder{border-left:4px solid var(--gold);padding:.2rem 0 .2rem 1.2rem;margin:1.4rem 0;font-style:italic;color:var(--ink-soft)}
+@media(max-width:800px){.welcome-grid{grid-template-columns:1fr;gap:2.5rem}.welcome-media{max-width:480px;margin-inline:auto}}
+
+/* VALUES */
+.values{background:linear-gradient(180deg,#fff,#f6f1e6)}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.5rem}
+.value{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow-sm);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.value:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.value .ico{width:70px;height:70px;margin:0 auto 1.1rem;border-radius:20px;display:grid;place-items:center}
+.value .ico svg{width:34px;height:34px;color:#fff}
+.value.v1 .ico{background:linear-gradient(135deg,#e23b52,#c8102e)}
+.value.v2 .ico{background:linear-gradient(135deg,#f2b705,#dd9e00)}
+.value.v3 .ico{background:linear-gradient(135deg,#2e8b5e,#1b5e3f)}
+.value h3{font-size:1.5rem;color:var(--green-deep)}
+.value p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.value::before{content:"";position:absolute;inset:0 0 auto 0;height:5px}
+.value.v1::before{background:var(--red)}.value.v2::before{background:var(--gold)}.value.v3::before{background:var(--green)}
+@media(max-width:760px){.value-grid{grid-template-columns:1fr}}
+
+/* JOURNEY */
+.journey{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.3rem;position:relative;box-shadow:var(--shadow-sm)}
+.step .n{width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--serif);font-weight:700;
+  display:grid;place-items:center;margin-bottom:.9rem}
+.step:nth-child(2) .n{background:var(--gold);color:var(--green-deep)}
+.step:nth-child(3) .n{background:var(--red)}
+.step:nth-child(4) .n{background:var(--green-deep)}
+.step h3{font-size:1.15rem;margin-bottom:.3rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.step .arrow{position:absolute;right:-26px;top:50%;transform:translateY(-50%);color:var(--gold);z-index:2}
+.step .arrow svg{width:26px;height:26px}
+.step:last-child .arrow{display:none}
+@media(max-width:860px){.journey{grid-template-columns:1fr 1fr}.step .arrow{display:none}}
+@media(max-width:460px){.journey{grid-template-columns:1fr}}
+
+/* PROGRAMMES */
+.programmes{background:var(--green-deep);color:#eafaf0;position:relative}
+.programmes h2,.programmes h3{color:#fff}
+.programmes .eyebrow{color:var(--gold-soft)}
+.programmes .eyebrow::before{background:var(--gold-soft)}
+.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2.5rem}
+.prog{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.8rem 1.5rem;
+  transition:transform .25s,background .25s;position:relative;overflow:hidden}
+.prog:hover{transform:translateY(-6px);background:rgba(255,255,255,.1)}
+.prog .ico{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:var(--gold);margin-bottom:1.1rem}
+.prog .ico svg{width:28px;height:28px;color:var(--green-deep)}
+.prog p{color:#cfe6d7;font-size:.95rem;margin:0}
+.prog .ages{display:inline-block;margin-top:.9rem;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--gold-soft);border:1px solid rgba(242,183,5,.4);padding:.25rem .7rem;border-radius:999px}
+@media(max-width:860px){.prog-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.prog-grid{grid-template-columns:1fr}}
+
+/* WHY / FEATURES */
+.feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:2.5rem}
+.feat{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.4rem;box-shadow:var(--shadow-sm)}
+.feat .ico{width:48px;height:48px;flex:none;border-radius:12px;background:#eef4ee;display:grid;place-items:center}
+.feat .ico svg{width:24px;height:24px;color:var(--green)}
+.feat h3{font-size:1.1rem;margin-bottom:.2rem}
+.feat p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+@media(max-width:700px){.feat-grid{grid-template-columns:1fr}}
+
+/* ADMISSIONS CTA band */
+.enrol{background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff;border-radius:28px;padding:clamp(2.2rem,5vw,3.5rem);
+  box-shadow:var(--shadow);text-align:center;position:relative;overflow:hidden}
+.enrol h2{color:#fff}
+.enrol p{color:#ffe1e6;max-width:48ch;margin-inline:auto}
+.enrol .actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.enrol::before,.enrol::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.enrol::before{width:260px;height:260px;top:-120px;right:-80px}
+.enrol::after{width:200px;height:200px;bottom:-110px;left:-60px}
+
+/* TESTIMONIAL / FAQ */
+.faq-wrap{max-width:780px;margin:2.5rem auto 0}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq summary{list-style:none;cursor:pointer;padding:1.1rem 1.3rem;font-weight:700;font-family:var(--serif);color:var(--green-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:1.08rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{width:26px;height:26px;flex:none;border-radius:50%;background:#eef4ee;display:grid;place-items:center;transition:.25s;color:var(--green)}
+.faq[open] summary .plus{transform:rotate(45deg);background:var(--gold);color:var(--green-deep)}
+.faq .a{padding:0 1.3rem 1.2rem;color:var(--ink-soft)}
+.faq .a p{margin:0}
+
+/* CONTACT */
+.contact{background:linear-gradient(180deg,#f6f1e6,#fff)}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.5rem;margin-top:2.5rem;align-items:start}
+.dept-cards{display:grid;gap:.8rem}
+.dept{display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;box-shadow:var(--shadow-sm)}
+.dept .ico{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--green);color:#fff}
+.dept .ico svg{width:22px;height:22px}
+.dept h4{font-family:var(--serif);margin:0 0 .15rem;font-size:1.05rem;color:var(--green-deep)}
+.dept p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.dept a{font-weight:700;text-decoration:none}
+.dept a:hover{text-decoration:underline}
+.contact-info{margin-top:1.4rem;display:grid;gap:.7rem}
+.info-row{display:flex;gap:.8rem;align-items:center;font-size:.96rem}
+.info-row svg{width:20px;height:20px;color:var(--red);flex:none}
+.info-row a{color:var(--ink);text-decoration:none;font-weight:600}
+
+/* FORM */
+.formcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(1.6rem,3vw,2.4rem)}
+.formcard h3{font-size:1.5rem}
+.form-note{font-size:.88rem;color:var(--ink-soft);margin-bottom:1.2rem}
+.field{margin-bottom:1rem}
+.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.35rem;color:var(--green-deep)}
+.field input,.field select,.field textarea{width:100%;font:inherit;padding:.8rem .9rem;border:1.5px solid #d6d0c2;border-radius:12px;
+  background:#fdfcf8;color:var(--ink);transition:border .15s,box-shadow .15s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(27,94,63,.15)}
+.field textarea{resize:vertical;min-height:110px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-consent{display:flex;gap:.6rem;align-items:flex-start;font-size:.86rem;color:var(--ink-soft);margin:.4rem 0 1.2rem}
+.form-consent input{width:1.2rem;height:1.2rem;margin-top:.15rem;flex:none;accent-color:var(--green)}
+.hp{position:absolute;left:-9999px}
+.form-ok{display:none;background:#eaf6ee;border:1.5px solid var(--green-light);color:var(--green-deep);border-radius:14px;padding:1.2rem;font-weight:600}
+.form-ok.show{display:block}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}}
+
+/* GALLERY */
+.gallery-sec{background:linear-gradient(180deg,#fff,#f6f1e6)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem;grid-auto-flow:dense}
+.g-item{position:relative;margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);aspect-ratio:4/3;background:#eef4ee}
+.g-item.g-wide{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.g-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s ease}
+.g-item:hover img{transform:scale(1.07)}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.5rem .95rem .7rem;color:#fff;font-weight:700;font-size:.92rem;
+  background:linear-gradient(transparent,rgba(9,38,25,.88))}
+.g-item .real-tag{position:absolute;top:.7rem;left:.7rem;background:var(--gold);color:var(--green-deep);font-size:.68rem;font-weight:800;
+  letter-spacing:.06em;text-transform:uppercase;padding:.25rem .6rem;border-radius:999px}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,1fr)}.g-item.g-wide{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr}.g-item.g-wide{grid-column:auto}}
+
+/* FOOTER */
+footer.site{background:var(--green-deep);color:#cfe6d7;padding:3.5rem 0 1.5rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1.05rem;margin-bottom:1rem;position:relative;padding-bottom:.5rem}
+footer.site h4::after{content:"";position:absolute;left:0;bottom:0;width:34px;height:3px;background:var(--gold);border-radius:3px}
+footer.site a{color:#cfe6d7;text-decoration:none}
+footer.site a:hover{color:var(--gold-soft)}
+.foot-links{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.95rem}
+.foot-brand{display:flex;gap:.8rem;align-items:center;margin-bottom:1rem}
+.foot-brand .crest-sm{width:52px;height:60px;flex:none}
+.foot-brand b{font-family:var(--serif);color:#fff;font-size:1.3rem;display:block;line-height:1}
+.foot-brand span{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);font-weight:800}
+.foot-contact{display:grid;gap:.6rem;font-size:.93rem}
+.foot-contact div{display:flex;gap:.6rem;align-items:flex-start}
+.foot-contact svg{width:17px;height:17px;color:var(--gold-soft);flex:none;margin-top:3px}
+.scripture{font-family:var(--serif);font-style:italic;color:var(--gold-soft);margin-top:1rem;font-size:.95rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.5rem;padding-top:1.4rem;display:flex;justify-content:space-between;
+  gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9fc2ac}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* MOBILE STICKY ACTIONS */
+.mobile-bar{display:none;position:fixed;inset:auto 0 0 0;z-index:55;background:#fff;border-top:1px solid var(--line);
+  box-shadow:0 -10px 30px -18px rgba(0,0,0,.4)}
+.mobile-bar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:.6rem;text-decoration:none;
+  font-size:.74rem;font-weight:700;color:var(--green-deep)}
+.mobile-bar a svg{width:20px;height:20px}
+.mobile-bar a.accent{background:var(--red);color:#fff}
+@media(max-width:940px){.mobile-bar{display:flex}body{padding-bottom:4.2rem}}
+
+/* REVEAL ANIM */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* BACK TO TOP */
+.totop{position:fixed;right:18px;bottom:88px;z-index:50;width:48px;height:48px;border-radius:50%;background:var(--green);
+  color:#fff;border:0;display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transition:.3s;box-shadow:var(--shadow-sm)}
+.totop.show{opacity:1;visibility:visible}
+.totop:hover{background:var(--green-deep);transform:translateY(-3px)}
+@media(min-width:941px){.totop{bottom:24px}}
+</style>
+</head>
+<body>
+
+<!-- ============ TOP UTILITY BAR ============ -->
+<div class="topbar">
+  <div class="wrap">
+    <a href="tel:+27116740833"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>011 674 0833</a>
+    <span class="sep hide-sm">•</span>
+    <a class="hide-sm" href="mailto:info@lckacademy.co.za"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>info@lckacademy.co.za</a>
+    <span class="sep hide-sm">•</span>
+    <span class="hide-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;vertical-align:-2px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Mon–Fri · 6:30am – 5:30pm</span>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site" id="siteHeader">
+  <div class="wrap navbar">
+    <a class="brand" href="#top" aria-label="LCK Academy home">
+      <img class="brand-logo" src="media/logo.png" alt="LCK Academy crest" width="66" height="50" />
+      <span><b>LCK Academy</b><span>Love · Courage · Knowledge</span></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programmes">Programmes</a></li>
+        <li><a href="#journey">Our School</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-gold header-cta-desktop" href="#contact">Book a tour</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow" style="color:var(--gold-soft)">Independent Nursery &amp; Primary School · Roodepoort</p>
+      <h1>Where every child is <span class="accent">loved, brave &amp; curious</span></h1>
+      <p class="lead">LCK Academy nurtures children from <strong>age 2 through to Grade 7</strong> in small, caring classes. Built on the vision of Love, Courage and Knowledge — so your child grows confident, kind and ready for the world.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#contact">Book a school tour
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#admissions">How to enrol</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Established 2012</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Ages 2 – Grade 7</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Small 1:20 classes</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>GDE registered</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="At a glance">
+  <div class="wrap reveal">
+    <div class="stat"><b>2012</b><span>Established</span></div>
+    <div class="stat"><b>2 – 13</b><span>Years of age</span></div>
+    <div class="stat"><b>1:20</b><span>Class ratio</span></div>
+    <div class="stat"><b>R–7</b><span>Grades offered</span></div>
+  </div>
+</section>
+
+<!-- ============ WELCOME / ABOUT ============ -->
+<section class="pad" id="about">
+  <div class="wrap welcome-grid">
+    <div class="welcome-media reveal">
+      <img class="photo-img" src="media/welcome.jpg" alt="An LCK Academy educator helping young learners at their desk" loading="lazy" />
+      <div class="badge-float"><b>12+</b><span>Years of care</span></div>
+    </div>
+    <div class="welcome-copy reveal">
+      <p class="eyebrow">Welcome to LCK Academy</p>
+      <h2>A small school with a very big heart</h2>
+      <p>LCK Academy was established on the <strong>1st of December 2012</strong> by <strong>Mischel Chetty</strong>, the owner and principal, who had a longing desire to one day have her very own school and give back to the community. The school started out as a nursery — <em>Little Courageous Kidz</em> — and today cares for children from <strong>2 years old right through to Grade 7</strong>.</p>
+      <p>With small classes of just <strong>1:20</strong> and warm, qualified educators, every child is known by name, challenged to grow, and encouraged to reach their full potential in a nurturing, disciplined environment.</p>
+      <blockquote class="founder">“We at LCK Academy believe in empowering children by giving them the opportunity to be educated. For this very reason we sponsor some of our less fortunate learners with free education for the year. We are in this together, for the betterment of our students and parents alike.”</blockquote>
+      <p class="sig">— Mischel Chetty, Founder &amp; Principal</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALUES ============ -->
+<section class="values pad" aria-label="Our values">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">What L·C·K stands for</p>
+      <h2>Three words at the heart of everything</h2>
+      <p class="lead">Our name is our promise. Every lesson, every playground moment and every report is shaped by these three ideas.</p>
+    </div>
+    <div class="value-grid">
+      <div class="value v1 reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.1C.2 8.5 1.9 5 5.3 5c2 0 3.3 1.1 4.1 2.3C10.2 6.1 11.5 5 13.5 5c3.4 0 5.1 3.5 3.3 6.9C19.5 16.4 12 21 12 21z"/></svg></div>
+        <h3>Love</h3>
+        <p>A caring, family-feel school where children feel safe, valued and encouraged to be kind to one another.</p>
+      </div>
+      <div class="value v2 reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3z"/></svg></div>
+        <h3>Courage</h3>
+        <p>“Be strong and courageous” (Joshua 1:9). We help children try, stumble, and get back up with confidence.</p>
+      </div>
+      <div class="value v3 reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 10v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
+        <h3>Knowledge</h3>
+        <p>Qualified educators and a solid curriculum that builds strong foundations and a lifelong love of learning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="pad" id="journey">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">The LCK journey</p>
+      <h2>One school, from first steps to Grade 7</h2>
+      <p class="lead">Your child can grow with us the whole way — a familiar, consistent home for their early years and primary school.</p>
+    </div>
+    <div class="journey">
+      <div class="step reveal"><div class="n">1</div><h3>Nursery School</h3><p>From age 2. Play-based early learning in a safe, loving space.</p>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      <div class="step reveal"><div class="n">2</div><h3>Full &amp; Half Day</h3><p>Flexible options to suit working families and little ones.</p>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      <div class="step reveal"><div class="n">3</div><h3>Primary School</h3><p>Structured, nurturing classrooms with qualified teachers.</p>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      <div class="step reveal"><div class="n">4</div><h3>Grade R to 7</h3><p>A complete primary journey that readies children for high school.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAMMES ============ -->
+<section class="programmes pad" id="programmes">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">What we offer</p>
+      <h2>Programmes &amp; activities</h2>
+      <p class="lead" style="color:#cfe6d7">From first words to final primary year — plus sport and extra-murals that help every child shine.</p>
+    </div>
+    <div class="prog-grid">
+      <div class="prog reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3-1 5H8c0-2-1-3-1-5a5 5 0 0 1 5-5z"/><path d="M9 17h6M10 21h4"/></svg></div>
+        <h3>Nursery School</h3><p>Our roots as “Little Courageous Kidz”. A gentle, play-rich start for the youngest learners.</p><span class="ages">Ages 2+</span></div>
+      <div class="prog reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg></div>
+        <h3>Primary School</h3><p>Caring, well-run classrooms where strong foundations and good character are built every day.</p><span class="ages">Grade 1–7</span></div>
+      <div class="prog reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16"/></svg></div>
+        <h3>Grade R to Grade 7</h3><p>A full, continuous curriculum that prepares learners confidently for high school.</p><span class="ages">Grade R–7</span></div>
+      <div class="prog reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18M3 12h18"/></svg></div>
+        <h3>Sports Activities</h3><p>Physical play and team sport that build fitness, courage and a healthy competitive spirit.</p><span class="ages">All ages</span></div>
+      <div class="prog reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+        <h3>Extra-Murals</h3><p>Music, art and enrichment activities that let every child discover their own talents.</p><span class="ages">All ages</span></div>
+      <div class="prog reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-10-9.1C.2 8.5 1.9 5 5.3 5c2 0 3.3 1.1 4.1 2.3C10.2 6.1 11.5 5 13.5 5c3.4 0 5.1 3.5 3.3 6.9C19.5 16.4 12 21 12 21z"/></svg></div>
+        <h3>Sponsored Places</h3><p>We sponsor some less-fortunate learners with free education for the year — giving back to our community.</p><span class="ages">Giving back</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY LCK ============ -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Why families choose us</p>
+      <h2>The LCK difference</h2>
+    </div>
+    <div class="feat-grid">
+      <div class="feat reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div><h3>Small 1:20 classes</h3><p>Every child is seen, known and supported — never lost in a crowd.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg></div>
+        <div><h3>Qualified educators</h3><p>Passionate, trained teachers who care deeply about each learner's progress.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div><h3>Nurturing &amp; disciplined</h3><p>A safe, structured environment where children can learn effectively and thrive.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-3M9 9v.01M9 12v.01M9 15v.01"/></svg></div>
+        <div><h3>One school, ages 2–13</h3><p>Nursery through Grade 7 under one roof — a consistent, familiar home as they grow.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery-sec pad" aria-label="Photo gallery">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">Life at LCK</p>
+      <h2>Moments from our school</h2>
+      <p class="lead">Learning, play, sport and celebration — the everyday joy of childhood at LCK Academy.</p>
+    </div>
+    <div class="gallery">
+      <figure class="g-item g-wide reveal"><img src="media/g-sports.jpg" alt="Children playing soccer together on the sports field" loading="lazy"><figcaption>Sport &amp; outdoor play</figcaption></figure>
+      <figure class="g-item reveal"><img src="media/g-heritage.jpg" alt="LCK Academy learners celebrating Heritage Day in traditional dress with their teacher" loading="lazy"><span class="real-tag">Our school</span><figcaption>Heritage Day celebrations</figcaption></figure>
+      <figure class="g-item reveal"><img src="media/g-nursery.jpg" alt="Toddlers playing with wooden toys in the nursery" loading="lazy"><figcaption>Our nursery</figcaption></figure>
+      <figure class="g-item reveal"><img src="media/g-learning.jpg" alt="Primary learners working together with learning blocks" loading="lazy"><figcaption>Hands-on learning</figcaption></figure>
+      <figure class="g-item reveal"><img src="media/g-art.jpg" alt="Children painting during an art and extra-mural activity" loading="lazy"><figcaption>Art &amp; extra-murals</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADMISSIONS CTA ============ -->
+<section class="pad-sm" id="admissions">
+  <div class="wrap">
+    <div class="enrol reveal">
+      <p class="eyebrow" style="color:#ffd7dd">Admissions open</p>
+      <h2>Come and see for yourself</h2>
+      <p>The best way to feel the LCK difference is to visit. Book a tour, meet our team, and picture your child here. We'd love to welcome your family.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#contact">Book a school tour</a>
+        <a class="btn btn-ghost" href="tel:+27116740833">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call 011 674 0833</a>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem;max-width:720px;margin-inline:auto">
+        <div><b style="font-family:var(--serif);font-size:1.6rem;display:block">1</b><span style="font-size:.82rem">Enquire online or call</span></div>
+        <div><b style="font-family:var(--serif);font-size:1.6rem;display:block">2</b><span style="font-size:.82rem">Visit &amp; tour the school</span></div>
+        <div><b style="font-family:var(--serif);font-size:1.6rem;display:block">3</b><span style="font-size:.82rem">Apply &amp; register</span></div>
+        <div><b style="font-family:var(--serif);font-size:1.6rem;display:block">4</b><span style="font-size:.82rem">Welcome to LCK!</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">Good to know</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-wrap">
+      <details class="faq reveal" open><summary>What ages and grades do you cater for?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="14" height="14"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="a"><p>We welcome children from <strong>2 years old</strong> in our nursery, right through to <strong>Grade 7</strong>, including Grade R. One school for the whole primary journey.</p></div></details>
+      <details class="faq reveal"><summary>How big are the classes?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="14" height="14"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="a"><p>Small — a ratio of about <strong>1:20</strong> per class — so every learner gets attention from our qualified educators.</p></div></details>
+      <details class="faq reveal"><summary>Do you offer full-day and half-day options?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="14" height="14"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="a"><p>Yes. Our nursery offers both <strong>full-day and half-day</strong> options. We're open Monday to Friday, 6:30am to 5:30pm. Please contact us for current fees and availability.</p></div></details>
+      <details class="faq reveal"><summary>How do we apply or arrange a visit?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="14" height="14"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="a"><p>The easiest way is to <a href="#contact">send an enquiry below</a> or call <a href="tel:+27116740833">011&nbsp;674&nbsp;0833</a>. We'll arrange a tour and guide you through registration.</p></div></details>
+      <details class="faq reveal"><summary>Where are you located?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="14" height="14"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="a"><p>21 Rose Street, Florida, Roodepoort, 1709 — <a href="https://www.google.com/maps/search/?api=1&query=21+Rose+Street+Florida+Roodepoort+1709" target="_blank" rel="noopener">get directions</a>. We are a GDE-registered school (Reg. 700401002).</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact pad" id="contact">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Reach the right person</h2>
+      <p class="lead">Tell us a little about your family and what you need. Choose a topic below and your message goes straight to the right team — we usually reply within one school day.</p>
+    </div>
+    <div class="contact-grid">
+      <!-- LEFT: departments + info -->
+      <div class="reveal">
+        <div class="dept-cards">
+          <div class="dept">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div>
+            <div><h4>Admissions &amp; Enrolment</h4><p>New learners, tours and registration.</p><a href="mailto:info@lckacademy.co.za?subject=Admissions%20enquiry">info@lckacademy.co.za</a></div>
+          </div>
+          <div class="dept">
+            <div class="ico" style="background:var(--gold);color:var(--green-deep)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3-1 5H8c0-2-1-3-1-5a5 5 0 0 1 5-5zM9 17h6M10 21h4"/></svg></div>
+            <div><h4>Nursery (Ages 2–5)</h4><p>Little Courageous Kidz — full &amp; half day.</p><a href="mailto:info@lckacademy.co.za?subject=Nursery%20enquiry">info@lckacademy.co.za</a></div>
+          </div>
+          <div class="dept">
+            <div class="ico" style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg></div>
+            <div><h4>Primary (Grade R–7)</h4><p>Curriculum, placement and school life.</p><a href="mailto:info@lckacademy.co.za?subject=Primary%20School%20enquiry">info@lckacademy.co.za</a></div>
+          </div>
+          <div class="dept">
+            <div class="ico" style="background:var(--green-deep)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+            <div><h4>Fees &amp; Accounts</h4><p>Statements, payments and billing queries.</p><a href="mailto:info@lckacademy.co.za?subject=Fees%20and%20accounts%20query">info@lckacademy.co.za</a></div>
+          </div>
+        </div>
+        <div class="contact-info">
+          <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+27116740833">011 674 0833</a></div>
+          <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@lckacademy.co.za">info@lckacademy.co.za</a></div>
+          <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><a href="https://www.google.com/maps/search/?api=1&query=21+Rose+Street+Florida+Roodepoort+1709" target="_blank" rel="noopener">21 Rose Street, Florida, Roodepoort, 1709</a></div>
+          <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Monday – Friday · 6:30am – 5:30pm</span></div>
+        </div>
+      </div>
+
+      <!-- RIGHT: enquiry form -->
+      <div class="formcard reveal">
+        <h3>Send an enquiry</h3>
+        <p class="form-note">We reply within one school day. Please don't include a child's ID number or health details in this form.</p>
+        <div class="form-ok" id="formOk" role="status">
+          ✓ Thanks! Your email app should now be open with your enquiry ready to send. If it didn't open, please email <a href="mailto:info@lckacademy.co.za">info@lckacademy.co.za</a> or call 011 674 0833.
+        </div>
+        <form id="enquiryForm" novalidate>
+          <div class="field">
+            <label for="topic">How can we help? *</label>
+            <select id="topic" name="topic" required>
+              <option value="Admissions &amp; Enrolment">Admissions &amp; enrolment</option>
+              <option value="Book a school tour">Book a school tour</option>
+              <option value="Nursery (Ages 2–5)">Nursery (ages 2–5)</option>
+              <option value="Primary School (Grade R–7)">Primary school (Grade R–7)</option>
+              <option value="Fees &amp; Accounts">Fees &amp; accounts</option>
+              <option value="Something else">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="name">Your name *</label>
+            <input id="name" name="name" autocomplete="name" required placeholder="Parent or guardian name" />
+          </div>
+          <div class="two-col">
+            <div class="field">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@email.com" />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Best number to reach you" />
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="field">
+              <label for="grade">Grade of interest</label>
+              <select id="grade" name="grade">
+                <option value="">Select…</option>
+                <option>Nursery (age 2–4)</option>
+                <option>Grade R</option>
+                <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option>
+                <option>Grade 4</option><option>Grade 5</option><option>Grade 6</option><option>Grade 7</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="start">When would you start?</label>
+              <select id="start" name="start">
+                <option value="">Not sure yet</option>
+                <option>As soon as possible</option>
+                <option>2027</option>
+                <option>2028</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" placeholder="Tell us a little about your child and what you'd like to know…"></textarea>
+          </div>
+          <input type="text" class="hp" id="company" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <label class="form-consent"><input type="checkbox" id="consent" required /> <span>I'm 18+ and happy for LCK Academy to use these details to answer my enquiry.</span></label>
+          <button class="btn btn-red" type="submit" style="width:100%;justify-content:center">
+            Send enquiry
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="media/logo.png" alt="LCK Academy crest" style="height:60px;width:auto;flex:none" />
+          <span><b>LCK Academy</b><span>Love · Courage · Knowledge</span></span>
+        </div>
+        <p style="font-size:.93rem;max-width:34ch">A nurturing independent nursery and primary school in Roodepoort, caring for children from age 2 to Grade 7 since 2012.</p>
+        <p class="scripture">“Be strong and courageous.” — Joshua 1:9</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="foot-links">
+          <li><a href="#about">About us</a></li>
+          <li><a href="#programmes">Programmes</a></li>
+          <li><a href="#journey">Our school</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Programmes</h4>
+        <ul class="foot-links">
+          <li><a href="#programmes">Nursery School</a></li>
+          <li><a href="#programmes">Primary School</a></li>
+          <li><a href="#programmes">Grade R to 7</a></li>
+          <li><a href="#programmes">Sports Activities</a></li>
+          <li><a href="#programmes">Extra-Murals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit &amp; Contact</h4>
+        <div class="foot-contact">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>21 Rose Street, Florida,<br>Roodepoort, 1709</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+27116740833">011 674 0833</a></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@lckacademy.co.za">info@lckacademy.co.za</a></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon–Fri · 6:30am – 5:30pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> LCK Academy · GDE Reg. 700401002 · All rights reserved.</span>
+      <span>Established 2012 by Mischel Chetty, Founder &amp; Principal.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY BAR -->
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a href="tel:+27116740833"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
+  <a href="mailto:info@lckacademy.co.za"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email</a>
+  <a class="accent" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3-1 5H8c0-2-1-3-1-5a5 5 0 0 1 5-5z"/></svg>Book a tour</a>
+</nav>
+
+<button class="totop" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="20" height="20"><path d="M18 15l-6-6-6 6"/></svg></button>
+
+<script>
+(function(){
+  "use strict";
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Header shadow on scroll
+  var header = document.getElementById('siteHeader');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var y = window.scrollY;
+    header.classList.toggle('scrolled', y > 10);
+    toTop.classList.toggle('show', y > 600);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // Mobile menu
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  var scrim = document.getElementById('scrim');
+  function closeMenu(){ nav.classList.remove('open'); scrim.classList.remove('show'); menuBtn.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); }
+  function toggleMenu(){
+    var open = nav.classList.toggle('open');
+    scrim.classList.toggle('show', open);
+    menuBtn.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true':'false');
+  }
+  menuBtn.addEventListener('click', toggleMenu);
+  scrim.addEventListener('click', closeMenu);
+  nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+
+  // Back to top
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  // Scroll reveal
+  var io;
+  if ('IntersectionObserver' in window){
+    io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // Enquiry form -> compose email to the right inbox (works with no backend)
+  var form = document.getElementById('enquiryForm');
+  var ok = document.getElementById('formOk');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    // honeypot
+    if (document.getElementById('company').value) return;
+    if (!form.checkValidity()){ form.reportValidity(); return; }
+    var topic = document.getElementById('topic').value.replace(/&amp;/g,'&');
+    var name  = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var grade = document.getElementById('grade').value;
+    var start = document.getElementById('start').value;
+    var msg   = document.getElementById('message').value.trim();
+
+    var body =
+      'Enquiry topic: ' + topic + '\n' +
+      'Name: ' + name + '\n' +
+      'Email: ' + email + '\n' +
+      (phone ? 'Phone: ' + phone + '\n' : '') +
+      (grade ? 'Grade of interest: ' + grade + '\n' : '') +
+      (start ? 'Preferred start: ' + start + '\n' : '') +
+      '\nMessage:\n' + (msg || '(none)') +
+      '\n\n— Sent from the LCK Academy website';
+
+    var subject = 'Website enquiry — ' + topic + (name ? ' (' + name + ')' : '');
+    var href = 'mailto:info@lckacademy.co.za'
+             + '?subject=' + encodeURIComponent(subject)
+             + '&body=' + encodeURIComponent(body);
+    window.location.href = href;
+    ok.classList.add('show');
+    ok.scrollIntoView({behavior:'smooth', block:'center'});
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
