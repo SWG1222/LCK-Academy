@@ -388,6 +388,27 @@ footer.site a:hover{color:var(--gold-soft)}
 .totop.show{opacity:1;visibility:visible}
 .totop:hover{background:var(--green-deep);transform:translateY(-3px)}
 @media(min-width:941px){.totop{bottom:24px;left:24px}}
+
+/* ===== MOBILE POLISH ===== */
+@media(max-width:600px){
+  /* compact, single-line brand in the header */
+  .navbar{padding:.45rem 0;gap:.5rem}
+  .brand{gap:.5rem}
+  .brand-logo{height:38px}
+  .brand b{font-size:1.02rem;white-space:nowrap}
+  .brand span{font-size:.52rem;letter-spacing:.09em;white-space:nowrap}
+  .menu-btn{width:42px;height:42px}
+  /* keep the year badge fully on-screen */
+  .welcome-media .badge-float{right:6px;bottom:-16px;padding:.65rem .95rem}
+  .welcome-media .badge-float b{font-size:1.2rem}
+  /* no floating button clutter on mobile (sticky bar + logo cover it) */
+  .totop{display:none}
+  /* a little more breathing room, tighter headings */
+  h1{font-size:clamp(2rem,8.5vw,2.6rem)}
+  h2{font-size:clamp(1.6rem,6.5vw,2rem)}
+  .lead{font-size:1.02rem}
+  .sec-head{max-width:none}
+}
 </style>
 </head>
 <body>
