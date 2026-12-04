@@ -323,13 +323,18 @@ footer.site a:hover{color:var(--gold-soft)}
 
 /* MOBILE STICKY ACTIONS */
 .mobile-bar{display:none;position:fixed;inset:auto 0 0 0;z-index:55;background:#fff;border-top:1px solid var(--line);
-  box-shadow:0 -10px 30px -18px rgba(0,0,0,.4)}
-.mobile-bar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:.6rem;text-decoration:none;
-  font-size:.74rem;font-weight:700;color:var(--green-deep)}
-.mobile-bar a svg{width:20px;height:20px}
-.mobile-bar a.accent{background:var(--red);color:#fff}
+  box-shadow:0 -8px 24px -16px rgba(0,0,0,.3);gap:.45rem;align-items:stretch;
+  padding:.45rem .55rem calc(.45rem + env(safe-area-inset-bottom,0px))}
+.mobile-bar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  padding:.4rem .2rem;text-decoration:none;font-size:.72rem;font-weight:700;color:var(--green-deep);
+  border-radius:12px;min-height:52px;line-height:1}
+.mobile-bar a:active{background:#eef3ee}
+.mobile-bar a svg{width:21px;height:21px}
 .mobile-bar a.wa{color:#1a7f4b}
-@media(max-width:940px){.mobile-bar{display:flex}body{padding-bottom:4.2rem}}
+.mobile-bar a.wa:active{background:#e7f6ee}
+.mobile-bar a.accent{flex:1.25;background:var(--red);color:#fff;box-shadow:0 6px 14px -7px rgba(200,16,46,.75)}
+.mobile-bar a.accent:active{background:var(--red-deep)}
+@media(max-width:940px){.mobile-bar{display:flex}body{padding-bottom:calc(5rem + env(safe-area-inset-bottom,0px))}}
 
 /* SOCIAL ICONS */
 .socials{display:flex;gap:.6rem;margin-top:1.2rem}
@@ -824,7 +829,7 @@ footer.site a:hover{color:var(--gold-soft)}
 <nav class="mobile-bar" aria-label="Quick actions">
   <a href="tel:+27116740833"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
   <a class="wa" href="https://wa.me/27116740833?text=Hi%20LCK%20Academy%2C%20I'd%20like%20to%20find%20out%20more%20about%20enrolling%20my%20child." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor"><path fill-rule="evenodd" d="M16 0C7.163 0 0 7.163 0 16c0 2.82.73 5.47 2.01 7.77L0 32l8.44-2.21A15.9 15.9 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.2c-2.5 0-4.84-.73-6.8-1.98l-.49-.29-5.01 1.31 1.34-4.88-.32-.5A13.14 13.14 0 0 1 2.8 16C2.8 8.71 8.71 2.8 16 2.8S29.2 8.71 29.2 16 23.29 29.2 16 29.2zm7.22-9.86c-.4-.2-2.35-1.16-2.71-1.29-.36-.13-.63-.2-.9.2-.26.4-1.03 1.29-1.26 1.56-.23.26-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.97-1.18-1.05-1.98-2.35-2.21-2.75-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.69.2-.23.26-.4.4-.66.13-.26.07-.5-.03-.69-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.69l-.76-.01c-.26 0-.69.1-1.05.5-.36.4-1.38 1.35-1.38 3.29 0 1.94 1.41 3.81 1.61 4.07.2.26 2.78 4.25 6.74 5.96.94.41 1.68.65 2.25.83.95.3 1.81.26 2.49.16.76-.11 2.35-.96 2.68-1.89.33-.93.33-1.72.23-1.89-.1-.17-.36-.27-.76-.47z"/></svg>WhatsApp</a>
-  <a class="accent" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3-1 5H8c0-2-1-3-1-5a5 5 0 0 1 5-5z"/></svg>Book a tour</a>
+  <a class="accent" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2v5M8 2v5M3 9.5h18"/></svg>Book a tour</a>
 </nav>
 
 <!-- WHATSAPP CHAT WIDGET -->
