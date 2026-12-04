@@ -328,7 +328,54 @@ footer.site a:hover{color:var(--gold-soft)}
   font-size:.74rem;font-weight:700;color:var(--green-deep)}
 .mobile-bar a svg{width:20px;height:20px}
 .mobile-bar a.accent{background:var(--red);color:#fff}
+.mobile-bar a.wa{color:#1a7f4b}
 @media(max-width:940px){.mobile-bar{display:flex}body{padding-bottom:4.2rem}}
+
+/* SOCIAL ICONS */
+.socials{display:flex;gap:.6rem;margin-top:1.2rem}
+.social-btn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.18);transition:transform .2s,background .2s}
+.social-btn svg{width:19px;height:19px;color:#fff;fill:#fff}
+.social-btn:hover{transform:translateY(-3px)}
+.social-btn.fb:hover{background:#1877f2;border-color:#1877f2}
+.social-btn.ig:hover{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.social-btn.wa:hover{background:#25d366;border-color:#25d366}
+.social-btn.yt:hover{background:#ff0000;border-color:#ff0000}
+
+/* WHATSAPP WIDGET */
+.wa-widget{position:fixed;right:20px;bottom:22px;z-index:60}
+.wa-fab{width:60px;height:60px;border-radius:50%;background:#25d366;border:0;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 12px 30px -8px rgba(37,211,102,.7);transition:transform .2s;position:relative}
+.wa-fab:hover{transform:scale(1.07)}
+.wa-fab svg{width:34px;height:34px;fill:#fff}
+.wa-fab .wa-badge{position:absolute;top:-2px;right:-2px;background:var(--red);color:#fff;font-size:.72rem;font-weight:800;
+  width:20px;height:20px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--cream)}
+.wa-fab .wa-pulse{position:absolute;inset:0;border-radius:50%;background:#25d366;opacity:.5;animation:wapulse 2.2s ease-out infinite;z-index:-1}
+@keyframes wapulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.8);opacity:0}}
+@media(prefers-reduced-motion:reduce){.wa-fab .wa-pulse{animation:none;display:none}}
+.wa-pop{position:absolute;bottom:74px;right:0;width:340px;max-width:calc(100vw - 40px);border-radius:16px;overflow:hidden;
+  background:#e5ddd5;box-shadow:0 24px 60px -16px rgba(0,0,0,.5);transform:translateY(12px) scale(.96);opacity:0;visibility:hidden;
+  transform-origin:bottom right;transition:transform .22s ease,opacity .22s ease,visibility .22s}
+.wa-pop.open{transform:none;opacity:1;visibility:visible}
+.wa-head{background:#128c7e;color:#fff;display:flex;align-items:center;gap:.7rem;padding:.9rem 1rem}
+.wa-head .wa-ava{width:42px;height:42px;border-radius:50%;background:#fff;object-fit:contain;padding:3px;flex:none}
+.wa-head b{display:block;font-family:var(--serif);font-size:1.05rem;line-height:1.1}
+.wa-head span{font-size:.76rem;opacity:.85;display:flex;align-items:center;gap:.35rem}
+.wa-head span::before{content:"";width:8px;height:8px;border-radius:50%;background:#7ff0a0;display:inline-block}
+.wa-close{margin-left:auto;background:transparent;border:0;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer;opacity:.85;padding:0 .2rem}
+.wa-close:hover{opacity:1}
+.wa-body{padding:1.4rem 1rem 1rem;background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:18px 18px;min-height:120px}
+.wa-msg{background:#fff;border-radius:2px 12px 12px 12px;padding:.7rem .85rem;max-width:88%;box-shadow:0 1px 1px rgba(0,0,0,.12);position:relative}
+.wa-msg p{margin:0 0 .4rem;font-size:.9rem;color:#111b21;line-height:1.5}
+.wa-msg p:last-of-type{margin-bottom:.2rem}
+.wa-msg .wa-time{font-size:.68rem;color:#667781;float:right;margin-top:.1rem}
+.wa-foot{display:flex;gap:.5rem;padding:.6rem;background:#f0f0f0}
+.wa-foot input{flex:1;border:0;border-radius:999px;padding:.65rem .9rem;font:inherit;font-size:.9rem;background:#fff;color:#111b21}
+.wa-foot input:focus{outline:2px solid #25d366}
+.wa-foot button{width:44px;height:44px;flex:none;border-radius:50%;border:0;background:#25d366;color:#fff;cursor:pointer;display:grid;place-items:center}
+.wa-foot button:hover{background:#1da851}
+.wa-foot button svg{width:20px;height:20px;fill:#fff}
+@media(max-width:940px){.wa-widget{display:none}}
 
 /* REVEAL ANIM */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
@@ -336,11 +383,11 @@ footer.site a:hover{color:var(--gold-soft)}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 
 /* BACK TO TOP */
-.totop{position:fixed;right:18px;bottom:88px;z-index:50;width:48px;height:48px;border-radius:50%;background:var(--green);
+.totop{position:fixed;left:18px;bottom:88px;z-index:50;width:46px;height:46px;border-radius:50%;background:var(--green);
   color:#fff;border:0;display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transition:.3s;box-shadow:var(--shadow-sm)}
 .totop.show{opacity:1;visibility:visible}
 .totop:hover{background:var(--green-deep);transform:translateY(-3px)}
-@media(min-width:941px){.totop{bottom:24px}}
+@media(min-width:941px){.totop{bottom:24px;left:24px}}
 </style>
 </head>
 <body>
@@ -620,6 +667,7 @@ footer.site a:hover{color:var(--gold-soft)}
         </div>
         <div class="contact-info">
           <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+27116740833">011 674 0833</a></div>
+          <div class="info-row"><svg viewBox="0 0 32 32" fill="#1a7f4b"><path fill-rule="evenodd" d="M16 0C7.163 0 0 7.163 0 16c0 2.82.73 5.47 2.01 7.77L0 32l8.44-2.21A15.9 15.9 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.2c-2.5 0-4.84-.73-6.8-1.98l-.49-.29-5.01 1.31 1.34-4.88-.32-.5A13.14 13.14 0 0 1 2.8 16C2.8 8.71 8.71 2.8 16 2.8S29.2 8.71 29.2 16 23.29 29.2 16 29.2zm7.22-9.86c-.4-.2-2.35-1.16-2.71-1.29-.36-.13-.63-.2-.9.2-.26.4-1.03 1.29-1.26 1.56-.23.26-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.97-1.18-1.05-1.98-2.35-2.21-2.75-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.69.2-.23.26-.4.4-.66.13-.26.07-.5-.03-.69-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.69l-.76-.01c-.26 0-.69.1-1.05.5-.36.4-1.38 1.35-1.38 3.29 0 1.94 1.41 3.81 1.61 4.07.2.26 2.78 4.25 6.74 5.96.94.41 1.68.65 2.25.83.95.3 1.81.26 2.49.16.76-.11 2.35-.96 2.68-1.89.33-.93.33-1.72.23-1.89-.1-.17-.36-.27-.76-.47z"/></svg><a href="https://wa.me/27116740833?text=Hi%20LCK%20Academy%2C%20I'd%20like%20to%20find%20out%20more%20about%20enrolling%20my%20child." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
           <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@lckacademy.co.za">info@lckacademy.co.za</a></div>
           <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><a href="https://www.google.com/maps/search/?api=1&query=21+Rose+Street+Florida+Roodepoort+1709" target="_blank" rel="noopener">21 Rose Street, Florida, Roodepoort, 1709</a></div>
           <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Monday – Friday · 6:30am – 5:30pm</span></div>
@@ -707,6 +755,12 @@ footer.site a:hover{color:var(--gold-soft)}
         </div>
         <p style="font-size:.93rem;max-width:34ch">A nurturing independent nursery and primary school in Roodepoort, caring for children from age 2 to Grade 7 since 2012.</p>
         <p class="scripture">“Be strong and courageous.” — Joshua 1:9</p>
+        <div class="socials" aria-label="LCK Academy on social media">
+          <a class="social-btn fb" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="LCK Academy on Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.56 9.87v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.88h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+          <a class="social-btn ig" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="LCK Academy on Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.12 1.38C1.35 2.67.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.12.66.66 1.33 1.08 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.86 5.86 0 0 0 2.12-1.38 5.86 5.86 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.12A5.86 5.86 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 12 8a4 4 0 0 1 0 8zm6.41-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg></a>
+          <a class="social-btn wa" href="https://wa.me/27116740833?text=Hi%20LCK%20Academy%2C%20I'd%20like%20to%20find%20out%20more." target="_blank" rel="noopener" aria-label="LCK Academy on WhatsApp"><svg viewBox="0 0 32 32"><path fill-rule="evenodd" d="M16 0C7.163 0 0 7.163 0 16c0 2.82.73 5.47 2.01 7.77L0 32l8.44-2.21A15.9 15.9 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.2c-2.5 0-4.84-.73-6.8-1.98l-.49-.29-5.01 1.31 1.34-4.88-.32-.5A13.14 13.14 0 0 1 2.8 16C2.8 8.71 8.71 2.8 16 2.8S29.2 8.71 29.2 16 23.29 29.2 16 29.2zm7.22-9.86c-.4-.2-2.35-1.16-2.71-1.29-.36-.13-.63-.2-.9.2-.26.4-1.03 1.29-1.26 1.56-.23.26-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.97-1.18-1.05-1.98-2.35-2.21-2.75-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.69.2-.23.26-.4.4-.66.13-.26.07-.5-.03-.69-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.69l-.76-.01c-.26 0-.69.1-1.05.5-.36.4-1.38 1.35-1.38 3.29 0 1.94 1.41 3.81 1.61 4.07.2.26 2.78 4.25 6.74 5.96.94.41 1.68.65 2.25.83.95.3 1.81.26 2.49.16.76-.11 2.35-.96 2.68-1.89.33-.93.33-1.72.23-1.89-.1-.17-.36-.27-.76-.47z"/></svg></a>
+          <a class="social-btn yt" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="LCK Academy on YouTube"><svg viewBox="0 0 24 24"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.77-1.77C19.33 5.13 12 5.13 12 5.13s-7.33 0-8.83.4A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.77 1.77c1.5.4 8.83.4 8.83.4s7.33 0 8.83-.4a2.5 2.5 0 0 0 1.77-1.77C23 15.2 23 12 23 12zM9.75 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+        </div>
       </div>
       <div>
         <h4>Explore</h4>
@@ -748,9 +802,36 @@ footer.site a:hover{color:var(--gold-soft)}
 <!-- MOBILE STICKY BAR -->
 <nav class="mobile-bar" aria-label="Quick actions">
   <a href="tel:+27116740833"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
-  <a href="mailto:info@lckacademy.co.za"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email</a>
+  <a class="wa" href="https://wa.me/27116740833?text=Hi%20LCK%20Academy%2C%20I'd%20like%20to%20find%20out%20more%20about%20enrolling%20my%20child." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor"><path fill-rule="evenodd" d="M16 0C7.163 0 0 7.163 0 16c0 2.82.73 5.47 2.01 7.77L0 32l8.44-2.21A15.9 15.9 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.2c-2.5 0-4.84-.73-6.8-1.98l-.49-.29-5.01 1.31 1.34-4.88-.32-.5A13.14 13.14 0 0 1 2.8 16C2.8 8.71 8.71 2.8 16 2.8S29.2 8.71 29.2 16 23.29 29.2 16 29.2zm7.22-9.86c-.4-.2-2.35-1.16-2.71-1.29-.36-.13-.63-.2-.9.2-.26.4-1.03 1.29-1.26 1.56-.23.26-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.97-1.18-1.05-1.98-2.35-2.21-2.75-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.69.2-.23.26-.4.4-.66.13-.26.07-.5-.03-.69-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.69l-.76-.01c-.26 0-.69.1-1.05.5-.36.4-1.38 1.35-1.38 3.29 0 1.94 1.41 3.81 1.61 4.07.2.26 2.78 4.25 6.74 5.96.94.41 1.68.65 2.25.83.95.3 1.81.26 2.49.16.76-.11 2.35-.96 2.68-1.89.33-.93.33-1.72.23-1.89-.1-.17-.36-.27-.76-.47z"/></svg>WhatsApp</a>
   <a class="accent" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3-1 5H8c0-2-1-3-1-5a5 5 0 0 1 5-5z"/></svg>Book a tour</a>
 </nav>
+
+<!-- WHATSAPP CHAT WIDGET -->
+<div class="wa-widget">
+  <div class="wa-pop" id="waPop" role="dialog" aria-label="Chat with LCK Academy on WhatsApp" aria-modal="false">
+    <div class="wa-head">
+      <img class="wa-ava" src="media/logo.png" alt="" />
+      <div><b>LCK Academy</b><span>Typically replies within a day</span></div>
+      <button class="wa-close" id="waClose" aria-label="Close chat">&times;</button>
+    </div>
+    <div class="wa-body">
+      <div class="wa-msg">
+        <p>Hi there! 👋</p>
+        <p>Welcome to LCK Academy. How can we help you today? Send us a message and a staff member will reply as soon as we can.</p>
+        <span class="wa-time">Online</span>
+      </div>
+    </div>
+    <form class="wa-foot" id="waForm">
+      <input id="waText" type="text" placeholder="Type a message…" autocomplete="off" aria-label="Your message" />
+      <button type="submit" aria-label="Send on WhatsApp"><svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg></button>
+    </form>
+  </div>
+  <button class="wa-fab" id="waFab" aria-label="Chat on WhatsApp" aria-expanded="false">
+    <span class="wa-pulse" aria-hidden="true"></span>
+    <svg viewBox="0 0 32 32"><path fill-rule="evenodd" d="M16 0C7.163 0 0 7.163 0 16c0 2.82.73 5.47 2.01 7.77L0 32l8.44-2.21A15.9 15.9 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.2c-2.5 0-4.84-.73-6.8-1.98l-.49-.29-5.01 1.31 1.34-4.88-.32-.5A13.14 13.14 0 0 1 2.8 16C2.8 8.71 8.71 2.8 16 2.8S29.2 8.71 29.2 16 23.29 29.2 16 29.2zm7.22-9.86c-.4-.2-2.35-1.16-2.71-1.29-.36-.13-.63-.2-.9.2-.26.4-1.03 1.29-1.26 1.56-.23.26-.46.3-.86.1-.4-.2-1.68-.62-3.2-1.97-1.18-1.05-1.98-2.35-2.21-2.75-.23-.4-.02-.61.17-.81.18-.18.4-.46.6-.69.2-.23.26-.4.4-.66.13-.26.07-.5-.03-.69-.1-.2-.9-2.16-1.23-2.96-.32-.78-.65-.67-.9-.69l-.76-.01c-.26 0-.69.1-1.05.5-.36.4-1.38 1.35-1.38 3.29 0 1.94 1.41 3.81 1.61 4.07.2.26 2.78 4.25 6.74 5.96.94.41 1.68.65 2.25.83.95.3 1.81.26 2.49.16.76-.11 2.35-.96 2.68-1.89.33-.93.33-1.72.23-1.89-.1-.17-.36-.27-.76-.47z"/></svg>
+    <span class="wa-badge">1</span>
+  </button>
+</div>
 
 <button class="totop" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="20" height="20"><path d="M18 15l-6-6-6 6"/></svg></button>
 
@@ -788,6 +869,32 @@ footer.site a:hover{color:var(--gold-soft)}
 
   // Back to top
   toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  // WhatsApp chat widget
+  var WA_NUMBER = '27116740833'; // placeholder — replace with the school's real WhatsApp number
+  var waFab = document.getElementById('waFab');
+  var waPop = document.getElementById('waPop');
+  var waClose = document.getElementById('waClose');
+  var waForm = document.getElementById('waForm');
+  var waText = document.getElementById('waText');
+  if (waFab){
+    var waToggle = function(open){
+      waPop.classList.toggle('open', open);
+      waFab.setAttribute('aria-expanded', open ? 'true':'false');
+      var badge = waFab.querySelector('.wa-badge'); if (badge) badge.style.display = open ? 'none':'';
+      if (open) setTimeout(function(){ waText.focus(); }, 220);
+    };
+    waFab.addEventListener('click', function(){ waToggle(!waPop.classList.contains('open')); });
+    waClose.addEventListener('click', function(){ waToggle(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') waToggle(false); });
+    waForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var msg = waText.value.trim() || "Hi LCK Academy, I'd like to find out more about enrolling my child.";
+      window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+      waText.value = '';
+      waToggle(false);
+    });
+  }
 
   // Scroll reveal
   var io;
